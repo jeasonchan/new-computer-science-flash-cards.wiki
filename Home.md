@@ -1,1 +1,12 @@
-Welcome to the new-computer-science-flash-cards wiki!
+# 1 原工程解析
+后端采用轻量级的服务框架，Flask。
+
+前端采用静态页面，html完全由后端的python对模板HTML进行修改，然后将整个html字符串返还给浏览器进行渲染，类似于jsp。
+
+## 1.1 后端
+主要做两件事：1、读写数据，2、读写html文件，当然还有一些http请求的处理。
+
+## 1.2 前端
+主要就是修改DOM树，在静态页面上做一些特效。
+
+# 2 新工程规划
